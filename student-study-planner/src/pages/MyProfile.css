@@ -1,0 +1,61 @@
+.profile-cement-page {
+    min-height: calc(100vh - 56px);
+    background-color: #d6dbe0;
+    background-image: radial-gradient(circle at top right, #e5e9ed 0%, #c8cfd6 100%);
+    padding: 36px 16px;
+}
+
+.profile-cement-card {
+    background: #ffffff;
+    border: 1px solid #b8c0c8;
+    border-radius: 14px;
+    box-shadow: 0 10px 26px rgba(33, 37, 41, 0.08);
+    padding: 28px;
+}
+
+.profile-top-strip {
+    background-color: #212529;
+    color: #f8f9fa;
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 24px;
+}
+
+.profile-badge-circle {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 12px;
+    background-color: #343a40;
+    border: 1px solid #6c757d;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-cement-card .form-label {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #495057;
+}
+
+.profile-cement-card .form-control,
+.profile-cement-card .form-select {
+    background-color: #f4f6f8;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    padding: 10px 12px;
+    color: #212529;
+}
+
+.profile-cement-card .form-control:focus,
+.profile-cement-card .form-select:focus {
+    background-color: #ffffff;
+    border-color: #212529;
+    box-shadow: 0 0 0 3px rgba(33, 37, 41, 0.12);
+}

@@ -1,0 +1,49 @@
+.register-bg {
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("./Dashboardbackground.png"); /* keep your existing image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.register-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 1.5px solid #93c5fd;
+    box-shadow: 0 22px 48px rgba(15, 23, 42, 0.24), 0 0 0 6px rgba(255, 255, 255, 0.65);
+}
+
+.register-card h3 {
+    color: #1d4ed8 !important;
+}
+
+.register-card .form-label {
+    font-weight: 600;
+    color: #1e3a8a;
+}
+
+.register-card .form-control,
+.register-card .form-select {
+    background-color: #f8fbff;
+    border: 1px solid #93c5fd;
+    color: #0f172a;
+}
+
+.register-card .form-control:focus,
+.register-card .form-select:focus {
+    background-color: #ffffff;
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 0.2rem rgba(29, 78, 216, 0.2);
+}
+
+.register-card .register-btn {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.register-card .register-btn:hover {
+    background-color: #1e40af;
+    border-color: #1e40af;
+}

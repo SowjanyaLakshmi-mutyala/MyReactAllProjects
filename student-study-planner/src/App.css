@@ -1,0 +1,90 @@
+/* src/App.css */
+
+/* 1. Shared readable background across pages with a soft light overlay */
+.dashboard-bg,
+.courses-bg,
+.home-bg {
+    min-height: 100vh;
+      background-image:url("./pages/backgroundHomePage.png"); 
+        /* linear-gradient(
+            rgba(241, 245, 249, 0.55),
+            rgba(224, 242, 254, 0.55)
+        ),
+        url("https://searchcreators.org/static/vtu_notes/study-assets/study-hero.png"); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #0f172a;
+}
+
+/* 2. Keep headings dark and legible over light surfaces */
+.dashboard-bg h1,
+.dashboard-bg h2,
+.dashboard-bg h4,
+.courses-bg h1,
+.courses-bg h2,
+.courses-bg h4,
+.home-bg h1,
+.home-bg h2 {
+    color: #0f172a !important;
+}
+
+/* 3. Crisp white cards with subtle elevation */
+.dashboard-bg .card,
+.courses-bg .card,
+.home-bg .card {
+    background-color: rgba(255, 255, 255, 0.96) !important;
+    border: 1px solid rgba(255, 255, 255, 0.85) !important;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-bg .card:hover,
+.courses-bg .card:hover,
+.home-bg .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12) !important;
+}
+
+/* Keep text white inside primary banners */
+.dashboard-bg .card.bg-primary {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+}
+
+.dashboard-bg .card.bg-primary h2,
+.dashboard-bg .card.bg-primary p {
+    color: #ffffff !important;
+}
+
+/* 4. Welcome / Home Hero Section with soft translucent gradient */
+home-hero {
+    background: rgba(255, 255, 255, 0.94) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid #cbd5e1;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+/* 5. Home Page Footer */
+.home-bg footer {
+    background: rgba(255, 255, 255, 0.94) !important;
+    color: #475569 !important;
+    border-top: 1px solid rgba(203, 213, 225, 0.8) !important;
+}
+/* ------------------- */
+/* Tinted backgrounds for Core Module cards */
+.home-bg .card.module-card-planner {
+    background: linear-gradient(160deg, rgba(239, 246, 255, 0.96), rgba(219, 234, 254, 0.94)) !important;
+    border: 1px solid rgba(147, 197, 253, 0.65) !important;
+}
+
+.home-bg .card.module-card-tasks {
+    background: linear-gradient(160deg, rgba(240, 253, 244, 0.96), rgba(220, 252, 231, 0.94)) !important;
+    border: 1px solid rgba(134, 239, 172, 0.65) !important;
+}
+
+.home-bg .card.module-card-career {
+    background: linear-gradient(160deg, rgba(250, 245, 255, 0.96), rgba(243, 232, 255, 0.94)) !important;
+    border: 1px solid rgba(216, 180, 254, 0.65) !important;
+}
